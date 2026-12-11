@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saidakbar-999.github.io/Somoni-AI/sitemap.xml
